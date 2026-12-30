@@ -1,0 +1,240 @@
+import type { ProjectItem } from "@/types/portfolio";
+
+export const projects: ProjectItem[] = [
+  {
+    id: "mediaos",
+    index: "01",
+    title: "MediaOS",
+    subtitle: "Media operations dashboard & editorial publishing control plane",
+    category: "Media Platform",
+    period: "Jul 2026 – Present",
+    organization: "LH2 Holdings · Bengaluru",
+    status: "Production Platform",
+    accent: "#C8FF3E",
+    motif: "mediaos",
+    overview:
+      "MediaOS powers day-to-day publishing operations for LH2 Holdings' media network. As Frontend Engineer, I build responsive, data-driven interfaces that help editorial and operations teams manage publishing workflows cleanly at scale.",
+    responsibilities: [
+      "Develop responsive, data-driven frontend interfaces for the MediaOS operations dashboard.",
+      "Architect reusable UI components shared across workflows to reduce drift and speed up delivery.",
+      "Collaborate closely with design, editorial, and backend engineering teams on feature specifications.",
+      "Conduct code reviews and leverage AI-assisted workflows (Cursor & Claude) for refactoring and debugging.",
+    ],
+    technologies: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "REST APIs", "Git"],
+    challenges: [
+      "Presenting dense operational publishing data without sacrificing clarity or visual calm.",
+      "Keeping dashboard views responsive while iterating quickly across multiple editorial requirements.",
+      "Maintaining component consistency alongside sister media frontends in the LH2 ecosystem.",
+    ],
+    decisions: [
+      "Composed modular, reusable interface primitives designed around editorial workflows rather than one-off screens.",
+      "Separated presentation and data concerns cleanly to simplify collaboration with backend APIs.",
+      "Prioritized responsive layout structure so operations remain usable across laptop and smaller screens.",
+    ],
+    results: [
+      "Active production platform serving LH2 Holdings' internal media operations team.",
+      "Consistent reusable component foundation accelerating feature delivery across sprints.",
+    ],
+    links: [
+      {
+        label: "MediaOS Dashboard",
+        url: "https://dashboard.lh2holdings.org",
+        kind: "live",
+      },
+    ],
+  },
+  {
+    id: "f4wonline",
+    index: "02",
+    title: "F4WOnline",
+    subtitle: "Next.js digital media experience for pro wrestling journalism",
+    category: "Digital Media",
+    period: "Jul 2026 – Present",
+    organization: "LH2 Holdings · Bengaluru",
+    status: "High-Traffic Production",
+    accent: "#6EE7FF",
+    motif: "f4w",
+    overview:
+      "F4W Online is a high-traffic pro wrestling news and analysis publication. I build and maintain its Next.js and React.js frontend with a sharp focus on fast article rendering, clean routing, and strong search discoverability.",
+    responsibilities: [
+      "Build and maintain production Next.js/React.js frontend experiences across editorial templates.",
+      "Implement SSR/SSG rendering strategies, structured metadata, and clean URL routing for article pages.",
+      "Build reusable editorial components for stories, listings, and content modules.",
+      "Review pull requests and coordinate releases with backend, editorial, and design stakeholders.",
+    ],
+    technologies: ["Next.js", "React.js", "TypeScript", "SSR / SSG", "Tailwind CSS", "SEO Metadata"],
+    challenges: [
+      "Balancing rich media storytelling with fast initial article loads for high-volume readership.",
+      "Ensuring structured metadata and routing remain clean and crawlable across evolving content formats.",
+      "Maintaining visual consistency across frequent editorial publishing updates.",
+    ],
+    decisions: [
+      "Adopted SSR/SSG boundaries deliberately so article pages ship fast HTML and complete SEO metadata.",
+      "Standardized reusable content blocks to streamline maintenance across LH2's media properties.",
+      "Paired clean semantic markup with predictable routing conventions for editorial discoverability.",
+    ],
+    results: [
+      "Production frontend serving a high-traffic global readership.",
+      "Structured metadata and SSR/SSG pipeline supporting search visibility and fast article delivery.",
+    ],
+    links: [
+      {
+        label: "Visit f4wonline.com",
+        url: "https://www.f4wonline.com",
+        kind: "live",
+      },
+    ],
+  },
+  {
+    id: "fadeaway-world",
+    index: "03",
+    title: "Fadeaway World",
+    subtitle: "High-traffic NBA & sports media platform engineered for speed",
+    category: "Sports Media",
+    period: "Jul 2026 – Present",
+    organization: "LH2 Holdings · Bengaluru",
+    status: "High-Traffic Production",
+    accent: "#FF8A3D",
+    motif: "fadeaway",
+    overview:
+      "Fadeaway World delivers fast-moving NBA news, rumors, and commentary to basketball fans. My work centers on maintaining resilient Next.js/React.js article experiences, clean navigation, and SEO-first rendering.",
+    responsibilities: [
+      "Build and maintain responsive React.js/Next.js frontend features for NBA news and editorial pages.",
+      "Implement SSR/SSG, structured metadata, and clean routing tuned for organic discovery and fast loads.",
+      "Engineer reusable components shared across article layouts and media modules.",
+      "Participate in cross-team collaboration and code reviews spanning design, editorial, and backend.",
+    ],
+    technologies: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "SSR / SSG", "Headless Content"],
+    challenges: [
+      "Handling fast-paced sports news cycles where article readability and mobile responsiveness are critical.",
+      "Keeping frontend templates maintainable while supporting high publishing throughput.",
+      "Delivering strong page speed and clean metadata on content-heavy editorial pages.",
+    ],
+    decisions: [
+      "Built reusable editorial modules that eliminate duplicate template code across story types.",
+      "Aligned SSR/SSG rendering with SEO metadata structures for reliable indexing.",
+      "Focused on responsive typography and layout stability across desktop and mobile readers.",
+    ],
+    results: [
+      "Maintained in production alongside F4WOnline and MediaOS across LH2's media portfolio.",
+      "Cleaner shared component patterns reducing turnaround time for editorial enhancements.",
+    ],
+    links: [
+      {
+        label: "Visit fadeawayworld.net",
+        url: "https://fadeawayworld.net",
+        kind: "live",
+      },
+    ],
+  },
+  {
+    id: "ai-edtech-suite",
+    index: "04",
+    title: "AI-Powered Learning Suite",
+    subtitle: "IELTS, PTE, NEET & JEE evaluation platforms serving 1,000+ active users",
+    category: "AI EdTech",
+    period: "Jun 2024 – Mar 2026",
+    organization: "DataSpark AI Solutions · Chennai",
+    status: "Led 6-Member Team",
+    accent: "#C8FF3E",
+    motif: "edtech",
+    overview:
+      "As Full Stack Developer & Frontend Team Lead at DataSpark AI Solutions, I owned frontend architecture from design system to deployment across 4 exam verticals (NEET, JEE, IELTS, PTE) — combining React/Next.js, RBAC, payments, LLM evaluation, and voice interfaces.",
+    responsibilities: [
+      "Led a 6-member frontend team through sprint planning, task allocation, and code reviews.",
+      "Architected React.js/Next.js interfaces with Redux and Tailwind CSS from design system to production.",
+      "Integrated REST APIs (Node.js, MongoDB, PostgreSQL), Razorpay checkout end-to-end, and JWT-based RBAC UI flows for admin, faculty, and student roles.",
+      "Collaborated with the AI/ML team to ship LLM-based automated answer evaluation and TTS/STT voice interfaces for IELTS/PTE and exam evaluation.",
+    ],
+    technologies: [
+      "Next.js",
+      "React.js",
+      "Redux",
+      "Tailwind CSS",
+      "Node.js",
+      "MongoDB",
+      "PostgreSQL",
+      "LLM APIs",
+      "TTS / STT",
+      "Razorpay",
+      "JWT RBAC",
+    ],
+    challenges: [
+      "Coordinating consistent UI quality across 4 distinct exam verticals with a 6-person frontend team.",
+      "Designing strict role-based UI boundaries for admin, faculty, and student accounts.",
+      "Making asynchronous LLM evaluation and speech-to-text/text-to-speech flows intuitive for learners.",
+    ],
+    decisions: [
+      "Established a shared design system and component guidelines to unify NEET, JEE, IELTS, and PTE experiences.",
+      "Introduced lazy loading, route-level code splitting, and Next.js SSR with structured metadata.",
+      "Implemented JWT-based RBAC UI guards paired with clear feedback states for AI grading and voice capture.",
+    ],
+    results: [
+      "Served 1,000+ active users across AI-enabled EdTech platforms.",
+      "Improved load performance by ~30% through lazy loading and code splitting.",
+      "Cut manual evaluation effort by ~40% with LLM-based automated grading and TTS/STT voice UI.",
+      "Zero unauthorized-access incidents across admin, faculty, and student RBAC flows.",
+    ],
+    links: [
+      {
+        label: "Internal Platform (Case Study)",
+        url: "#playground",
+        kind: "internal",
+      },
+    ],
+  },
+  {
+    id: "creative-web-lab",
+    index: "05",
+    title: "Creative Web & Systems Lab",
+    subtitle: "Interactive 3D, real-time communication & UI architecture experiments",
+    category: "Creative Lab",
+    period: "Ongoing",
+    organization: "Personal Engineering Practice",
+    status: "Experimental",
+    accent: "#6EE7FF",
+    motif: "lab",
+    overview:
+      "An ongoing studio playground exploring creative frontend craft, WebGL spatial interfaces, WebRTC / Socket.IO real-time experiences, and reusable UI architecture — including the interactive demos built directly into this portfolio.",
+    responsibilities: [
+      "Design and engineer interactive React Three Fiber / Three.js experiments with reduced-motion and mobile fallbacks.",
+      "Prototype real-time communication flows using WebRTC, Socket.IO, and push notifications.",
+      "Explore component composition patterns, rendering behavior, and performance budgeting.",
+    ],
+    technologies: [
+      "Three.js",
+      "React Three Fiber",
+      "Framer Motion",
+      "WebRTC",
+      "Socket.IO",
+      "GraphQL",
+      "Docker",
+    ],
+    challenges: [
+      "Making experimental 3D visuals feel purposeful and editorial rather than distracting.",
+      "Keeping GPU and main-thread overhead low so experiences stay smooth across hardware tiers.",
+      "Translating abstract engineering concepts into tactile interactive demonstrations.",
+    ],
+    decisions: [
+      "Lazy-loaded WebGL canvases behind dynamic imports with lightweight fallback surfaces.",
+      "Paused offscreen rendering loops and scaled DPR/particle counts for mobile viewports.",
+      "Built working in-browser simulations in the Beyond the Interface lab below.",
+    ],
+    results: [
+      "Interactive live demonstrations integrated directly into this portfolio's Technical Playground.",
+      "Source experiments published publicly on GitHub.",
+    ],
+    links: [
+      {
+        label: "Explore GitHub",
+        url: "https://github.com/MoniiMano",
+        kind: "github",
+      },
+      {
+        label: "Open Playground",
+        url: "#playground",
+        kind: "internal",
+      },
+    ],
+  },
+];
